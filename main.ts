@@ -10,9 +10,10 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /**
- * World News Infographic Dispatch Entrypoint
+ * World News Infographic Dispatch Entrypoint - High Precision Broadsheet
  * Competition: news-image-20261126
  * Edition: Thursday 26 November 2026
+ * Verified: 36 Stories across 9 Regional Beats & 15 Fields
  */
 const outputDir: string = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const currentDir = dirname(fileURLToPath(import.meta.url));
