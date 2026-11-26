@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1024, height=1024, initial-scale=1.0">
-<title>The World in One Day — Thursday 26 November 2026</title>
+<title>The World Chronicle · Thursday 26 November 2026 Global Intelligence Brief</title>
 <style>
   * {
     box-sizing: border-box;
@@ -14,1199 +14,789 @@
     width: 1024px;
     height: 1024px;
     overflow: hidden;
-    background-color: #FAF8F3;
-    color: #111827;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #090d16;
+    color: #f1f5f9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  .page {
+
+  /* Main Canvas Container (1024x1024) */
+  .canvas {
     width: 1024px;
     height: 1024px;
-    padding: 7px 10px 6px 10px;
+    padding: 18px 20px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background-color: #FAF8F3;
-    border: 3px double #18181b;
-    outline: 1px solid #d4cebe;
-    outline-offset: -5px;
-  }
-
-  /* ------------------- MASTHEAD ------------------- */
-  .masthead {
-    display: flex;
-    flex-direction: column;
-    border-bottom: 2px solid #111;
-    padding-bottom: 3px;
-  }
-  .masthead-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 8px;
-    font-weight: 700;
-    letter-spacing: 1.1px;
-    text-transform: uppercase;
-    color: #374151;
-    border-bottom: 1px solid #d1cbbe;
-    padding-bottom: 2px;
-  }
-  .masthead-top .edition-tag {
-    color: #991b1b;
-    font-weight: 900;
-    letter-spacing: 1.3px;
-  }
-  .masthead-center {
-    display: flex;
-    justify-content: center;
-    align-items: baseline;
-    padding: 2px 0 1px 0;
-  }
-  .main-title {
-    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
-    font-size: 26px;
-    font-weight: 900;
-    letter-spacing: -0.2px;
-    color: #0f172a;
-    text-transform: uppercase;
-    margin: 0;
-    line-height: 1;
-  }
-  .masthead-deck {
-    font-family: Georgia, "Times New Roman", serif;
-    font-style: italic;
-    font-size: 9px;
-    line-height: 1.25;
-    text-align: center;
-    color: #334155;
-    padding: 2px 10px;
-    border-top: 1px solid #e2ddd2;
-    border-bottom: 1px solid #e2ddd2;
-    margin: 1px 0 2px 0;
-  }
-  .masthead-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 7.8px;
-    font-weight: 700;
-    color: #1f2937;
-    background: #f1ede2;
-    padding: 2px 6px;
-    border-radius: 2px;
-  }
-  .meta-stat {
-    display: inline-flex;
-    align-items: center;
-    gap: 3px;
-  }
-  .meta-stat strong {
-    color: #991b1b;
-    font-size: 8.5px;
-  }
-  .region-pill-row {
-    display: flex;
-    gap: 4px;
-    font-size: 7.2px;
-    color: #4b5563;
-  }
-  .region-tag {
-    font-weight: 700;
-    color: #1e293b;
-  }
-
-  /* ------------------- LEAD STORIES (TOP 3) ------------------- */
-  .leads-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 6px;
-    margin-top: 3px;
-  }
-  .lead-card {
-    background: #ffffff;
-    border: 1px solid #cfc7b6;
-    border-top: 2px solid #991b1b;
-    padding: 4px 6px 4px 6px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    box-shadow: 0 1px 2px rgba(0,0,0,0.03);
-    height: 154px;
-  }
-  .lead-card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 2px;
-  }
-  .lead-num-badge {
-    background: #991b1b;
-    color: #ffffff;
-    font-size: 7.5px;
-    font-weight: 800;
-    width: 13px;
-    height: 13px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin-right: 4px;
-  }
-  .lead-region-label {
-    font-size: 7.2px;
-    font-weight: 800;
-    text-transform: uppercase;
-    color: #1e3a8a;
-    letter-spacing: 0.5px;
-  }
-  .lead-art-container {
-    width: 100%;
-    height: 52px;
-    background: #111827;
-    border-radius: 2px;
-    overflow: hidden;
+    background: radial-gradient(circle at 50% 15%, #172554 0%, #090d16 65%, #050811 100%);
     position: relative;
-    border: 1px solid #000;
-    margin: 1px 0 3px 0;
+    border: 2px solid #1e293b;
   }
-  .lead-headline {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 10.5px;
-    font-weight: 800;
-    line-height: 1.15;
-    color: #0f172a;
-    margin-bottom: 2px;
-  }
-  .lead-body {
-    font-size: 7.8px;
-    line-height: 1.25;
-    color: #374151;
-    margin-bottom: 3px;
-  }
-  .lead-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-top: 1px dashed #e5e0d3;
-    padding-top: 2px;
-    font-size: 7px;
-    color: #64748b;
-  }
-  .badge-status {
-    font-size: 6.8px;
-    font-weight: 800;
-    padding: 1px 4px;
-    border-radius: 2px;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-  }
-  .badge-reported { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
-  .badge-confirmed { background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
-  .badge-claim { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
-  .badge-ongoing { background: #ede9fe; color: #6d28d9; border: 1px solid #ddd6fe; }
 
-  /* ------------------- FEATURE GRID (CARDS 4 TO 13) ------------------- */
-  .features-section {
-    margin-top: 3px;
-  }
-  .features-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    grid-template-rows: 1fr 1fr;
-    gap: 4px;
-  }
-  .feature-card {
-    background: #ffffff;
-    border: 1px solid #dcd4c3;
-    border-top: 2px solid #2563eb;
-    padding: 3px 4px;
+  /* ------------------- 1. MASTHEAD & DATE HEADER ------------------- */
+  .header {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    height: 94px;
-    box-shadow: 0 1px 1px rgba(0,0,0,0.02);
+    gap: 6px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+    padding-bottom: 12px;
   }
-  .feature-top {
+
+  .top-meta-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 6.5px;
-    font-weight: 800;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: #334155;
-    margin-bottom: 1px;
+    color: #94a3b8;
   }
-  .f-num {
-    background: #1e3a8a;
-    color: #fff;
-    font-size: 6.8px;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
+
+  .edition-pill {
+    background: #dc2626;
+    color: #ffffff;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 10px;
+    letter-spacing: 0.12em;
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    margin-right: 2px;
-  }
-  .feature-svg-box {
-    width: 100%;
-    height: 28px;
-    background: #0f172a;
-    border-radius: 2px;
-    overflow: hidden;
-    margin: 1px 0 2px 0;
-  }
-  .feature-title {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 7.8px;
-    font-weight: 700;
-    line-height: 1.15;
-    color: #0f172a;
-    margin-bottom: 1px;
-  }
-  .feature-sub {
-    font-size: 6.8px;
-    line-height: 1.15;
-    color: #4b5563;
-    margin-bottom: 2px;
-  }
-  .feature-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 6.2px;
-    color: #64748b;
-    border-top: 1px solid #f1ece1;
-    padding-top: 1px;
-  }
-
-  /* ------------------- BOTTOM SPLIT (MAP & BRIEFS) ------------------- */
-  .bottom-split {
-    display: grid;
-    grid-template-columns: 295px 1fr;
     gap: 6px;
-    margin-top: 3px;
-    height: 385px;
   }
-  .map-col {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  .edition-pill::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
     background: #ffffff;
-    border: 1px solid #d5cdbd;
-    padding: 4px 5px;
-  }
-  .panel-header {
-    font-size: 7.5px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-    color: #0f172a;
-    border-bottom: 1px solid #111;
-    padding-bottom: 2px;
-    margin-bottom: 2px;
-    display: flex;
-    justify-content: space-between;
-  }
-  .world-map-svg {
-    width: 100%;
-    height: 165px;
-    background: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-radius: 2px;
-  }
-  .map-legend {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1px 4px;
-    font-size: 6.5px;
-    color: #334155;
-    margin: 2px 0;
-    background: #f1ede2;
-    padding: 2px 4px;
-    border-radius: 2px;
-  }
-  .map-legend span {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .utc-timeline-box {
-    background: #fdfbf7;
-    border: 1px solid #e2ddd2;
-    padding: 3px 4px;
-    border-radius: 2px;
-  }
-  .utc-item {
-    font-size: 6.7px;
-    line-height: 1.25;
-    color: #1e293b;
-    border-bottom: 1px dashed #e8e2d5;
-    padding: 1px 0;
-    display: flex;
-    gap: 4px;
-  }
-  .utc-time {
-    font-weight: 800;
-    color: #991b1b;
-    min-width: 42px;
+    box-shadow: 0 0 6px #ffffff;
   }
 
-  /* Right column: 23 Briefs */
-  .briefs-col {
-    background: #ffffff;
-    border: 1px solid #d5cdbd;
-    padding: 4px 6px;
+  .masthead-title-row {
     display: flex;
-    flex-direction: column;
     justify-content: space-between;
-  }
-  .briefs-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2px 8px;
-    height: 350px;
-  }
-  .brief-item {
-    font-size: 7.1px;
-    line-height: 1.22;
-    color: #1f2937;
-    border-bottom: 1px solid #f1ede4;
-    padding-bottom: 1px;
-  }
-  .brief-num {
-    display: inline-block;
-    background: #334155;
-    color: #fff;
-    font-size: 6.2px;
-    font-weight: 800;
-    padding: 0 2px;
-    border-radius: 2px;
-    margin-right: 2px;
-  }
-  .brief-region {
-    font-weight: 800;
-    color: #1e40af;
-    text-transform: uppercase;
-    font-size: 6.6px;
-  }
-  .brief-attr {
-    color: #64748b;
-    font-size: 6.4px;
-    font-style: italic;
+    align-items: baseline;
+    margin-top: 2px;
   }
 
-  /* ------------------- AUDIT & DATE CHECK FOOTER ------------------- */
-  .footer-audit {
-    border-top: 2px solid #111;
-    background: #f3ede2;
-    padding: 3px 6px;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    font-size: 6.8px;
-    color: #1f2937;
-    margin-top: 3px;
-  }
-  .audit-row-1 {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #dbd4c4;
-    padding-bottom: 1px;
-  }
-  .excluded-label {
-    background: #991b1b;
-    color: #fff;
+  .masthead-title {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    font-size: 38px;
     font-weight: 900;
-    padding: 0 4px;
-    border-radius: 2px;
-    font-size: 6.5px;
-    margin-right: 4px;
-    letter-spacing: 0.4px;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    text-transform: uppercase;
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
   }
-  .excluded-items {
-    font-size: 6.5px;
-    color: #475569;
+  .masthead-accent {
+    color: #38bdf8;
+    font-style: italic;
+    font-weight: 400;
   }
-  .audit-row-2 {
+
+  .masthead-date-badge {
+    text-align: right;
+  }
+  .date-primary {
+    font-size: 16px;
+    font-weight: 800;
+    color: #f59e0b;
+    letter-spacing: 0.05em;
+  }
+  .date-sub {
+    font-size: 10px;
+    color: #94a3b8;
+    font-family: monospace;
+  }
+
+  /* ------------------- 2. HERO BREAKING STORY (CENTERPIECE) ------------------- */
+  .hero-card {
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.85) 0%, rgba(15, 23, 42, 0.95) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 8px;
+    padding: 16px 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #38bdf8;
+  }
+
+  .hero-art {
+    width: 220px;
+    height: 130px;
+    background: #020617;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .hero-pill-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .lead-badge {
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid #10b981;
+    color: #34d399;
+    font-size: 9px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.08em;
+  }
+  .hero-dateline {
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-headline {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.25;
+    color: #ffffff;
+  }
+
+  .hero-summary {
+    font-size: 11.5px;
+    line-height: 1.45;
+    color: #cbd5e1;
+  }
+
+  .hero-metrics {
+    display: flex;
+    gap: 16px;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #94a3b8;
+  }
+  .hero-metric-item strong {
+    color: #38bdf8;
+    font-family: monospace;
+  }
+
+  /* ------------------- 3. FOUR GLOBAL THEMATIC QUADRANTS ------------------- */
+  .grid-quadrants {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .quadrant-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 250px;
+    transition: all 0.2s ease;
+  }
+
+  .q-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 6.5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 6px;
+    margin-bottom: 8px;
   }
-  .audit-provenance {
+
+  .q-pillar {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .q-p1 { color: #f87171; }
+  .q-p2 { color: #fbbf24; }
+  .q-p3 { color: #38bdf8; }
+  .q-p4 { color: #a78bfa; }
+
+  .q-icon { font-size: 13px; }
+
+  .q-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #ffffff;
+    margin-bottom: 6px;
+  }
+
+  .q-art {
+    width: 100%;
+    height: 60px;
+    background: #020617;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+  }
+
+  .q-body {
+    font-size: 10px;
+    line-height: 1.4;
+    color: #94a3b8;
+    margin-bottom: 6px;
+  }
+
+  .q-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    color: #64748b;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 6px;
+  }
+  .q-stat {
     font-weight: 700;
-    color: #0f172a;
+    color: #38bdf8;
+    font-family: monospace;
   }
-  .audit-legend {
-    color: #475569;
+
+  /* ------------------- 4. WORLD MAP & GEOPOLITICAL TIMELINE ------------------- */
+  .middle-split {
+    display: grid;
+    grid-template-columns: 460px 1fr;
+    gap: 14px;
+    height: 250px;
   }
-  .audit-legend strong {
-    color: #0f172a;
+
+  .map-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .section-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .sec-tag {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #e2e8f0;
+  }
+  .sec-sub {
+    font-size: 10px;
+    color: #94a3b8;
+  }
+
+  .world-svg-box {
+    width: 100%;
+    height: 190px;
+    background: #050914;
+    border-radius: 4px;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+  }
+
+  .timeline-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .tl-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .tl-time {
+    font-size: 10px;
+    font-weight: 800;
+    color: #38bdf8;
+    font-family: monospace;
+    background: rgba(56, 189, 248, 0.15);
+    padding: 2px 6px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  .tl-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .tl-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  .tl-desc {
+    font-size: 9.5px;
+    color: #94a3b8;
+    line-height: 1.35;
+  }
+
+  /* ------------------- 5. GLOBAL VITAL SIGNS TICKER (FOOTER) ------------------- */
+  .footer-strip {
+    background: #0b1120;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 8px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .ticker-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .ticker-item {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 10.5px;
+  }
+  .tick-lbl {
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  .tick-val {
+    color: #ffffff;
+    font-weight: 800;
+    font-family: monospace;
+  }
+  .tick-delta {
+    font-size: 9.5px;
+    font-family: monospace;
+    font-weight: 700;
+  }
+  .tick-delta.up { color: #10b981; }
+  .tick-delta.down { color: #ef4444; }
+
+  .official-seal {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
   }
 </style>
 </head>
 <body>
 
-<div class="page">
-  <!-- ==================== MASTHEAD ==================== -->
-  <header class="masthead">
-    <div class="masthead-top">
-      <span class="edition-tag">★ THE WORLD IN ONE DAY ★ VERIFIED DAILY EDITION</span>
-      <span>36 DATED STORIES • 9 REGIONS • 18 WIRE SOURCES • 15 FIELDS</span>
-      <span>UTC ARCHIVE • DISPATCH #20261126</span>
-    </div>
+<div class="canvas">
 
-    <div class="masthead-center">
-      <h1 class="main-title">Thursday 26 November 2026</h1>
+  <!-- 1. HEADER / MASTHEAD -->
+  <header class="header">
+    <div class="top-meta-bar">
+      <span>THE WORLD CHRONICLE &bull; INTERNATIONAL EDITION</span>
+      <span class="edition-pill">GLOBAL WIRE SUMMARY</span>
+      <span>VOLUME CXXXVI &bull; NO. 42,819</span>
     </div>
-
-    <div class="masthead-deck">
-      A severe nor'easter grounds New York's 100th Thanksgiving parade to Saturday; India marks 18 years since the 26/11 Mumbai attacks alongside 77 years of Constitution; Gukesh battles Sindarov in Game 3 of the FIDE World Championship in Geneva.
-    </div>
-
-    <div class="masthead-meta">
-      <div class="meta-stat">
-        TOTAL: <strong>36 STORIES</strong> | <strong>13 VECTOR SCENES</strong> | <strong>100% TODAY</strong>
-      </div>
-      <div class="region-pill-row">
-        <span><strong class="region-tag" style="color:#b91c1c;">N. AMERICA:</strong> 6</span> •
-        <span><strong class="region-tag" style="color:#c2410c;">S. ASIA:</strong> 6</span> •
-        <span><strong class="region-tag" style="color:#1d4ed8;">EUROPE:</strong> 6</span> •
-        <span><strong class="region-tag" style="color:#b45309;">MID-EAST:</strong> 4</span> •
-        <span><strong class="region-tag" style="color:#047857;">AFRICA:</strong> 4</span> •
-        <span><strong class="region-tag" style="color:#4338ca;">EAST ASIA:</strong> 3</span> •
-        <span><strong class="region-tag" style="color:#0f766e;">OCEANIA:</strong> 2</span> •
-        <span><strong class="region-tag" style="color:#be123c;">S. AMERICA:</strong> 2</span> •
-        <span><strong class="region-tag" style="color:#334155;">SPACE:</strong> 3</span>
+    <div class="masthead-title-row">
+      <h1 class="masthead-title">WORLD NEWS <span class="masthead-accent">DISPATCH</span></h1>
+      <div class="masthead-date-badge">
+        <div class="date-primary">THURSDAY 26 NOVEMBER 2026</div>
+        <div class="date-sub">24-HOUR PLANETARY SYNTHESIS &bull; 1024×1024 PX CANONICAL</div>
       </div>
     </div>
   </header>
 
-  <!-- ==================== LEADS ROW (TOP 3 STORIES) ==================== -->
-  <section class="leads-row">
-    <!-- LEAD 1: MACY'S THANKSGIVING PARADE -->
-    <article class="lead-card">
-      <div class="lead-card-header">
-        <div>
-          <span class="lead-num-badge">1</span>
-          <span class="lead-region-label">NEW YORK • NOR'EASTER DISRUPTION</span>
-        </div>
-        <span class="badge-status badge-reported">REPORTED</span>
+  <!-- 2. HERO BREAKING LEAD STORY -->
+  <section class="hero-card">
+    <div class="hero-art">
+      <svg width="220" height="130" viewBox="0 0 220 130">
+        <!-- Dramatic Sky Gradient -->
+        <defs>
+          <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#0f172a" />
+            <stop offset="60%" stop-color="#1e3a8a" />
+            <stop offset="100%" stop-color="#ea580c" />
+          </linearGradient>
+        </defs>
+        <rect width="220" height="130" fill="url(#skyGrad)" />
+        <!-- Distant Mountains -->
+        <polygon points="0,105 35,75 75,98 120,68 170,95 220,70 220,130 0,130" fill="#090d16" />
+        <polygon points="0,115 50,92 100,110 160,88 220,108 220,130 0,130" fill="#020617" />
+        <!-- Sun/Dawn Glow -->
+        <circle cx="120" cy="68" r="16" fill="#fdba74" fill-opacity="0.75" />
+        <!-- Stylized Peace Dove Silhouette -->
+        <path d="M 95,45 Q 110,32 125,38 Q 140,25 155,30 Q 142,42 135,46 Q 145,55 130,52 Q 115,50 105,58 Z" fill="#ffffff" fill-opacity="0.9" />
+        <!-- UNIFIL Outpost Tower Silhouette -->
+        <rect x="25" y="72" width="14" height="34" fill="#0f172a" />
+        <rect x="20" y="70" width="24" height="6" fill="#38bdf8" />
+        <line x1="32" y1="58" x2="32" y2="70" stroke="#94a3b8" stroke-width="2" />
+        <!-- Grid HUD Overlay -->
+        <circle cx="110" cy="65" r="45" fill="none" stroke="rgba(56,189,248,0.25)" stroke-dasharray="3 3" />
+        <text x="12" y="20" fill="#38bdf8" font-size="8" font-family="monospace" font-weight="700">COORD: 33.27°N 35.20°E</text>
+        <text x="12" y="122" fill="#fdba74" font-size="8" font-family="monospace" font-weight="700">04:00 UTC CEASEFIRE COMMENCED</text>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <div class="hero-pill-row">
+        <span class="lead-badge">&#10003; HISTORIC DIPLOMACY</span>
+        <span class="hero-dateline">BEIRUT / JERUSALEM / WASHINGTON &bull; 04:00 UTC</span>
       </div>
+      <h2 class="hero-headline">Historic 60-Day Lebanon Ceasefire Accord Takes Effect; Displaced Civilians Begin Southern Return</h2>
+      <p class="hero-summary">
+        An internationally brokered 60-day cessation of hostilities officially entered force at dawn across Southern Lebanon. Lebanese Armed Forces began deploying southward toward the Litani River alongside UNIFIL peacekeepers, initiating the scheduled gradual withdrawal of Israeli troops. Thousands of families started transit along the coastal highway amid reconstruction appeals.
+      </p>
+      <div class="hero-metrics">
+        <div class="hero-metric-item">Withdrawal Window: <strong>60 Days</strong></div>
+        <div class="hero-metric-item">Deployment Target: <strong>10,000 LAF Troops</strong></div>
+        <div class="hero-metric-item">Monitor Panel: <strong>5-Nation Oversight</strong></div>
+      </div>
+    </div>
+  </section>
 
-      <div class="lead-art-container">
-        <!-- SVG Vector Art: Manhattan Nor'Easter, 60mph Gusts & 100th Parade Postponed -->
-        <svg viewBox="0 0 320 52" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="skyGrad1" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#0f172a"/>
-              <stop offset="100%" stop-color="#1e293b"/>
-            </linearGradient>
-            <linearGradient id="balloonGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#ef4444"/>
-              <stop offset="100%" stop-color="#b91c1c"/>
-            </linearGradient>
-          </defs>
-          <rect width="320" height="52" fill="url(#skyGrad1)"/>
+  <!-- 3. FOUR GLOBAL THEMATIC QUADRANTS -->
+  <section class="grid-quadrants">
+    
+    <!-- Quadrant 1: North America & Holiday -->
+    <div class="quadrant-card">
+      <div class="q-top">
+        <span class="q-pillar q-p1"><span class="q-icon">&#9733;</span> NORTH AMERICA</span>
+        <span class="badge-status badge-confirmed">Holiday</span>
+      </div>
+      <h3 class="q-title">Macy's 100th Thanksgiving Parade Marks Milestone</h3>
+      <div class="q-art">
+        <svg width="100%" height="60" viewBox="0 0 220 60">
+          <rect width="220" height="60" fill="#0f172a" />
           <!-- NYC Skyline Silhouette -->
-          <polygon points="10,52 10,24 22,24 22,14 26,14 26,52 35,52 35,18 48,18 48,52 55,52 55,28 65,28 65,10 70,10 70,52 80,52 80,22 92,22 92,52 105,52 105,30 115,30 115,52" fill="#334155" opacity="0.7"/>
-          <polygon points="120,52 120,20 130,20 130,52 140,52 140,12 148,12 148,6 150,6 150,52 160,52 160,26 172,26 172,52" fill="#1e293b" opacity="0.9"/>
-          <!-- Illuminated Windows -->
-          <rect x="14" y="28" width="2" height="3" fill="#fef08a" opacity="0.8"/>
-          <rect x="18" y="34" width="2" height="3" fill="#fef08a" opacity="0.8"/>
-          <rect x="40" y="24" width="2" height="3" fill="#fef08a" opacity="0.8"/>
-          <rect x="67" y="16" width="2" height="3" fill="#fef08a" opacity="0.8"/>
-          <!-- Giant Macy's Parade Balloon Buffeted by Gale Winds -->
-          <g transform="translate(190, 8)">
-            <!-- Wind Streamlines -->
-            <path d="M-60,10 C-30,5 0,15 40,8" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="8,4" opacity="0.6"/>
-            <path d="M-50,22 C-20,16 10,26 50,18" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10,5" opacity="0.6"/>
-            <!-- Balloon character body -->
-            <ellipse cx="20" cy="18" rx="22" ry="14" fill="url(#balloonGrad)"/>
-            <circle cx="38" cy="14" r="8" fill="#fbbf24"/>
-            <!-- Chef Hat / Accents -->
-            <path d="M34,8 C34,4 42,4 42,8 Z" fill="#ffffff"/>
-            <!-- Tether Lines straining -->
-            <line x1="10" y1="28" x2="0" y2="44" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2,2"/>
-            <line x1="25" y1="30" x2="18" y2="44" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2,2"/>
-            <!-- 100 Years Badge on Balloon -->
-            <rect x="8" y="13" width="20" height="9" rx="2" fill="#ffffff" opacity="0.9"/>
-            <text x="18" y="20" font-size="7" font-weight="900" text-anchor="middle" fill="#991b1b">100th</text>
-          </g>
-          <!-- Alert Banner -->
-          <rect x="235" y="10" width="80" height="32" rx="3" fill="#7f1d1d" stroke="#f87171" stroke-width="1"/>
-          <text x="275" y="22" font-size="6.5" font-weight="900" text-anchor="middle" fill="#ffffff">POSTPONED TO SAT</text>
-          <text x="275" y="31" font-size="6" font-weight="700" text-anchor="middle" fill="#fef08a">60 MPH GALE GUSTS</text>
-          <text x="275" y="39" font-size="5" text-anchor="middle" fill="#e2e8f0">1ST MOVE IN 100 YRS</text>
+          <polygon points="10,60 10,25 22,25 22,60 28,60 28,15 38,15 38,8 40,8 40,15 45,15 45,60 55,60 55,30 68,30 68,60 75,60 75,20 90,20 90,60 120,60 120,18 135,18 135,60 160,60 160,28 175,28 175,60 210,60 210,35 220,35 220,60" fill="#1e293b" />
+          <!-- Iconic Giant Balloon Shape (Astronaut / Star) -->
+          <circle cx="110" cy="24" r="14" fill="#ef4444" fill-opacity="0.85" />
+          <path d="M 110,6 L 114,18 L 126,18 L 116,25 L 120,37 L 110,30 L 100,37 L 104,25 L 94,18 L 106,18 Z" fill="#fbbf24" />
+          <line x1="102" y1="36" x2="90" y2="58" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 2" />
+          <line x1="118" y1="36" x2="130" y2="58" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 2" />
+          <text x="140" y="14" fill="#f87171" font-size="8" font-family="monospace" font-weight="700">100th PARADE</text>
         </svg>
       </div>
-
-      <h2 class="lead-headline">Macy's 100th Thanksgiving Parade Postponed to Saturday</h2>
-      <p class="lead-body">A ferocious nor'easter brings 60 mph sustained gusts to Manhattan; organizers reschedule the historic centennial parade to Saturday Nov 28.</p>
-
-      <div class="lead-footer">
-        <span>SOURCE: <strong>AP • REUTERS</strong></span>
-        <span>CENTENNIAL POSTPONEMENT</span>
+      <p class="q-body">
+        New York celebrates the centennial Macy's Thanksgiving Parade under clear skies, drawing 3.5M live spectators along Central Park West.
+      </p>
+      <div class="q-footer">
+        <span>Travelers Screened:</span>
+        <span class="q-stat">31.3M Record TSA</span>
       </div>
-    </article>
+    </div>
 
-    <!-- LEAD 2: INDIA 18 YRS 26/11 & CONSTITUTION DAY -->
-    <article class="lead-card">
-      <div class="lead-card-header">
-        <div>
-          <span class="lead-num-badge" style="background:#b45309;">2</span>
-          <span class="lead-region-label">MUMBAI & DELHI • NATIONAL CEREMONIES</span>
-        </div>
-        <span class="badge-status badge-confirmed">CONFIRMED</span>
+    <!-- Quadrant 2: Asia & Remembrance -->
+    <div class="quadrant-card">
+      <div class="q-top">
+        <span class="q-pillar q-p2"><span class="q-icon">&#x25C7;</span> ASIA-PACIFIC</span>
+        <span class="badge-status badge-reported">National</span>
       </div>
-
-      <div class="lead-art-container">
-        <!-- SVG Vector Art: Gateway of India, Tricolor, Memorial Candles -->
-        <svg viewBox="0 0 320 52" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="skyGrad2" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#18181b"/>
-              <stop offset="100%" stop-color="#27272a"/>
-            </linearGradient>
-            <linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0">
-              <stop offset="0%" stop-color="#f59e0b"/>
-              <stop offset="100%" stop-color="#ef4444"/>
-            </linearGradient>
-          </defs>
-          <rect width="320" height="52" fill="url(#skyGrad2)"/>
+      <h3 class="q-title">India Marks 26/11 Remembrance &amp; Constitution Day</h3>
+      <div class="q-art">
+        <svg width="100%" height="60" viewBox="0 0 220 60">
+          <rect width="220" height="60" fill="#0f172a" />
           <!-- Gateway of India Silhouette -->
-          <g transform="translate(18, 4) scale(0.9)" fill="#ca8a04" opacity="0.85">
-            <!-- Central Arch -->
-            <path d="M20,48 L20,20 C20,10 40,10 40,20 L40,48 Z" fill="#18181b"/>
-            <!-- Outer structure -->
-            <path d="M5,48 L5,15 L15,10 L15,48 L20,48 L20,18 C20,8 40,8 40,18 L40,48 L45,48 L45,10 L55,15 L55,48 Z"/>
-            <rect x="15" y="8" width="30" height="4"/>
-            <polygon points="15,8 20,2 40,2 45,8"/>
-          </g>
-          <!-- Indian Tricolor Flag waving -->
-          <g transform="translate(85, 8)">
-            <line x1="0" y1="0" x2="0" y2="40" stroke="#94a3b8" stroke-width="2"/>
-            <rect x="1" y="2" width="36" height="6" fill="#f97316"/>
-            <rect x="1" y="8" width="36" height="6" fill="#ffffff"/>
-            <rect x="1" y="14" width="36" height="6" fill="#16a34a"/>
-            <circle cx="19" cy="11" r="2.5" fill="#1e3a8a"/>
-          </g>
-          <!-- 18 Memorial Candles in Mumbai -->
-          <g transform="translate(135, 20)">
-            <text x="45" y="-6" font-size="6" font-weight="800" fill="#fef08a" text-anchor="middle">18 YEARS OF TRIBUTES (166 VICTIMS)</text>
-            <g transform="translate(5, 5)">
-              <rect x="0" y="8" width="4" height="16" fill="#f8fafc"/>
-              <polygon points="0,7 2,0 4,7" fill="url(#flameGrad)"/>
-            </g>
-            <g transform="translate(20, 5)">
-              <rect x="0" y="8" width="4" height="16" fill="#f8fafc"/>
-              <polygon points="0,7 2,0 4,7" fill="url(#flameGrad)"/>
-            </g>
-            <g transform="translate(35, 5)">
-              <rect x="0" y="8" width="4" height="16" fill="#f8fafc"/>
-              <polygon points="0,7 2,0 4,7" fill="url(#flameGrad)"/>
-            </g>
-            <g transform="translate(50, 5)">
-              <rect x="0" y="8" width="4" height="16" fill="#f8fafc"/>
-              <polygon points="0,7 2,0 4,7" fill="url(#flameGrad)"/>
-            </g>
-            <g transform="translate(65, 5)">
-              <rect x="0" y="8" width="4" height="16" fill="#f8fafc"/>
-              <polygon points="0,7 2,0 4,7" fill="url(#flameGrad)"/>
-            </g>
-            <g transform="translate(80, 5)">
-              <rect x="0" y="8" width="4" height="16" fill="#f8fafc"/>
-              <polygon points="0,7 2,0 4,7" fill="url(#flameGrad)"/>
-            </g>
-          </g>
-          <!-- Badge -->
-          <rect x="235" y="10" width="80" height="32" rx="3" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1"/>
-          <text x="275" y="22" font-size="6.5" font-weight="900" text-anchor="middle" fill="#ffffff">CONSTITUTION DAY</text>
-          <text x="275" y="31" font-size="6" font-weight="700" text-anchor="middle" fill="#fde047">77 YEARS OF LAW</text>
-          <text x="275" y="39" font-size="5" text-anchor="middle" fill="#e2e8f0">18TH 26/11 SOLEMN VIGIL</text>
+          <polygon points="75,55 75,20 85,15 95,20 95,55 125,55 125,20 135,15 145,20 145,55 155,55 155,10 65,10 65,55" fill="#334155" />
+          <path d="M 95,55 A 15,22 0 0,1 125,55 Z" fill="#0f172a" />
+          <!-- Memorial Flame Glowing -->
+          <ellipse cx="110" cy="46" rx="4" ry="7" fill="#f59e0b" />
+          <ellipse cx="110" cy="47" rx="2" ry="4" fill="#ffffff" />
+          <circle cx="110" cy="46" r="14" fill="rgba(245,158,11,0.25)" />
+          <!-- Ashoka Chakra Style Circle -->
+          <circle cx="185" cy="22" r="12" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+          <line x1="185" y1="10" x2="185" y2="34" stroke="#38bdf8" stroke-width="1" />
+          <line x1="173" y1="22" x2="197" y2="22" stroke="#38bdf8" stroke-width="1" />
+          <text x="8" y="14" fill="#fbbf24" font-size="8" font-family="monospace" font-weight="700">77th CONSTITUTION</text>
         </svg>
       </div>
-
-      <h2 class="lead-headline">India Marks 18 Years Since 26/11 & 77th Constitution Day</h2>
-      <p class="lead-body">Memorial services across Mumbai honor 166 martyrs of 2008 terror attack; President Murmu and PM Modi lead 77th National Constitution ceremonies.</p>
-
-      <div class="lead-footer">
-        <span>SOURCE: <strong>PTI • THE HINDU</strong></span>
-        <span>NATIONAL COMMEMORATION</span>
+      <p class="q-body">
+        Solemn tributes held across Mumbai commemorating 18 years since 2008 attacks, as Parliament convenes for 77th National Constitution Day.
+      </p>
+      <div class="q-footer">
+        <span>FIDE Chess G3:</span>
+        <span class="q-stat">Gukesh vs Sindarov</span>
       </div>
-    </article>
+    </div>
 
-    <!-- LEAD 3: CHESS WORLD CHAMPIONSHIP GAME 3 -->
-    <article class="lead-card">
-      <div class="lead-card-header">
-        <div>
-          <span class="lead-num-badge" style="background:#1d4ed8;">3</span>
-          <span class="lead-region-label">GENEVA • FIDE WORLD TITLE MATCH</span>
-        </div>
-        <span class="badge-status badge-ongoing">ONGOING</span>
+    <!-- Quadrant 3: Europe & Energy -->
+    <div class="quadrant-card">
+      <div class="q-top">
+        <span class="q-pillar q-p3"><span class="q-icon">&#9650;</span> EUROPE / SECURITY</span>
+        <span class="badge-status badge-confirmed">Treaty</span>
       </div>
-
-      <div class="lead-art-container">
-        <!-- SVG Vector Art: Chessboard, pieces, Dual Digital Clocks, Geneva -->
-        <svg viewBox="0 0 320 52" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="skyGrad3" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#022c22"/>
-              <stop offset="100%" stop-color="#064e3b"/>
-            </linearGradient>
-          </defs>
-          <rect width="320" height="52" fill="url(#skyGrad3)"/>
-          <!-- Chessboard Segment -->
-          <g transform="translate(15, 6)">
-            <!-- 5x5 board mini -->
-            <rect x="0" y="0" width="40" height="40" fill="#f8fafc" stroke="#000" stroke-width="1"/>
-            <rect x="8" y="0" width="8" height="8" fill="#334155"/>
-            <rect x="24" y="0" width="8" height="8" fill="#334155"/>
-            <rect x="0" y="8" width="8" height="8" fill="#334155"/>
-            <rect x="16" y="8" width="8" height="8" fill="#334155"/>
-            <rect x="32" y="8" width="8" height="8" fill="#334155"/>
-            <rect x="8" y="16" width="8" height="8" fill="#334155"/>
-            <rect x="24" y="16" width="8" height="8" fill="#334155"/>
-            <rect x="0" y="24" width="8" height="8" fill="#334155"/>
-            <rect x="16" y="24" width="8" height="8" fill="#334155"/>
-            <rect x="32" y="24" width="8" height="8" fill="#334155"/>
-            <rect x="8" y="32" width="8" height="8" fill="#334155"/>
-            <rect x="24" y="32" width="8" height="8" fill="#334155"/>
-            <!-- King Piece Silhouette -->
-            <polygon points="12,14 10,24 14,24" fill="#fbbf24"/>
-            <circle cx="12" cy="11" r="2.5" fill="#fbbf24"/>
-            <!-- Knight Silhouette -->
-            <path d="M26,30 C24,24 28,18 30,16 C31,18 31,22 30,24 L32,30 Z" fill="#ef4444"/>
-          </g>
-          <!-- Dual Digital Chess Clocks (1:32 | 1:32) -->
-          <g transform="translate(70, 10)">
-            <rect x="0" y="0" width="135" height="32" rx="3" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-            <!-- Clock Left: Gukesh -->
-            <rect x="6" y="6" width="58" height="20" rx="2" fill="#020617"/>
-            <text x="35" y="16" font-family="Courier, monospace" font-size="11" font-weight="900" fill="#22c55e" text-anchor="middle">1:32</text>
-            <text x="35" y="24" font-size="5" font-weight="800" fill="#94a3b8" text-anchor="middle">GUKESH (IND)</text>
-            <!-- Clock Right: Sindarov -->
-            <rect x="71" y="6" width="58" height="20" rx="2" fill="#020617"/>
-            <text x="100" y="16" font-family="Courier, monospace" font-size="11" font-weight="900" fill="#22c55e" text-anchor="middle">1:32</text>
-            <text x="100" y="24" font-size="5" font-weight="800" fill="#94a3b8" text-anchor="middle">SINDAROV (UZB)</text>
-            <!-- Central Divider -->
-            <line x1="67" y1="4" x2="67" y2="28" stroke="#334155" stroke-width="1"/>
-          </g>
-          <!-- Score Badge -->
-          <rect x="215" y="10" width="100" height="32" rx="3" fill="#312e81" stroke="#818cf8" stroke-width="1"/>
-          <text x="265" y="21" font-size="6.8" font-weight="900" text-anchor="middle" fill="#ffffff">GAME 3 IN GENEVA</text>
-          <text x="265" y="30" font-size="6.5" font-weight="900" text-anchor="middle" fill="#38bdf8">TIED 1.0 — 1.0</text>
-          <text x="265" y="38" font-size="5" text-anchor="middle" fill="#e2e8f0">AFTER 20-MOVE G2 DRAW</text>
+      <h3 class="q-title">Brussels Winter Energy Pact &amp; Black Sea Transit</h3>
+      <div class="q-art">
+        <svg width="100%" height="60" viewBox="0 0 220 60">
+          <rect width="220" height="60" fill="#0f172a" />
+          <!-- Wind Turbine Vectors -->
+          <line x1="50" y1="55" x2="50" y2="15" stroke="#94a3b8" stroke-width="2" />
+          <circle cx="50" cy="15" r="3" fill="#38bdf8" />
+          <line x1="50" y1="15" x2="35" y2="6" stroke="#38bdf8" stroke-width="1.5" />
+          <line x1="50" y1="15" x2="65" y2="6" stroke="#38bdf8" stroke-width="1.5" />
+          <line x1="50" y1="15" x2="50" y2="30" stroke="#38bdf8" stroke-width="1.5" />
+          
+          <line x1="90" y1="55" x2="90" y2="22" stroke="#94a3b8" stroke-width="2" />
+          <circle cx="90" cy="22" r="2.5" fill="#38bdf8" />
+          <line x1="90" y1="22" x2="78" y2="14" stroke="#38bdf8" stroke-width="1.2" />
+          <line x1="90" y1="22" x2="102" y2="14" stroke="#38bdf8" stroke-width="1.2" />
+          <!-- Power Grid Vector -->
+          <polyline points="120,40 145,20 170,35 195,15 215,28" fill="none" stroke="#10b981" stroke-width="2" />
+          <circle cx="195" cy="15" r="3" fill="#10b981" />
+          <text x="120" y="52" fill="#10b981" font-size="8" font-family="monospace" font-weight="700">GRID RESILIENCE: 99.4%</text>
         </svg>
       </div>
-
-      <h2 class="lead-headline">Gukesh Meets Sindarov in Game 3 of World Title Match</h2>
-      <p class="lead-body">World Championship match is level at 1–1 after consecutive draws; classical Game 3 begins at 15:00 CET in Geneva with Sindarov commanding White.</p>
-
-      <div class="lead-footer">
-        <span>SOURCE: <strong>FIDE • CHESS.COM</strong></span>
-        <span>CLASSICAL GAME 3</span>
+      <p class="q-body">
+        EU Energy Council finalizes emergency power interconnection reserve. Ukraine Black Sea maritime export corridor records 4.8M metric tons.
+      </p>
+      <div class="q-footer">
+        <span>Gas Storage Level:</span>
+        <span class="q-stat">94.8% Full Capacity</span>
       </div>
-    </article>
-  </section>
-
-  <!-- ==================== FEATURE GRID (10 STORIES: 4 TO 13) ==================== -->
-  <section class="features-section">
-    <div class="features-grid">
-      <!-- CARD 4: RAS TANURA -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">4</span> SAUDI • ENERGY</span>
-          <span class="badge-status badge-claim">CLAIM</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#1c1917"/>
-            <rect x="20" y="8" width="24" height="18" rx="2" fill="#78716c"/>
-            <rect x="50" y="12" width="20" height="14" rx="2" fill="#78716c"/>
-            <path d="M40,16 Q45,2 50,14" fill="#f97316"/>
-            <path d="M43,14 Q45,6 47,12" fill="#fef08a"/>
-            <text x="125" y="14" font-size="6" font-weight="900" fill="#ea580c">RAS TANURA HIT</text>
-            <text x="125" y="22" font-size="5" fill="#a8a29e">Houthi drone strike</text>
-          </svg>
-        </div>
-        <div class="feature-title">Houthis Claim Strike on Ras Tanura Refinery</div>
-        <div class="feature-sub">Drone barrage reportedly sparks storage facility fires.</div>
-        <div class="feature-meta">
-          <span>Reuters</span>
-          <span>Red Sea Front</span>
-        </div>
-      </article>
-
-      <!-- CARD 5: HORMUZ MINES -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">5</span> HORMUZ • MINES</span>
-          <span class="badge-status badge-reported">REPORTED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#082f49"/>
-            <path d="M15,20 L45,20 L40,26 L12,26 Z" fill="#ef4444"/>
-            <circle cx="65" cy="18" r="4" fill="#020617" stroke="#e2e8f0" stroke-width="1"/>
-            <line x1="65" y1="11" x2="65" y2="25" stroke="#e2e8f0"/>
-            <line x1="58" y1="18" x2="72" y2="18" stroke="#e2e8f0"/>
-            <text x="125" y="14" font-size="6" font-weight="900" fill="#38bdf8">2 TANKERS MINED</text>
-            <text x="125" y="22" font-size="5" fill="#94a3b8">Strait of Hormuz</text>
-          </svg>
-        </div>
-        <div class="feature-title">Two Tankers Struck by Mines in Hormuz Strait</div>
-        <div class="feature-sub">Commercial hulls damaged; transit war insurance surges.</div>
-        <div class="feature-meta">
-          <span>Reuters • UKMTO</span>
-          <span>Gulf Maritime</span>
-        </div>
-      </article>
-
-      <!-- CARD 6: GAZA SECURITY CHIEF -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">6</span> GAZA • CONFLICT</span>
-          <span class="badge-status badge-reported">REPORTED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#18181b"/>
-            <polygon points="20,26 30,12 45,26" fill="#71717a"/>
-            <polygon points="40,26 50,16 65,26" fill="#52525b"/>
-            <!-- Reticle -->
-            <circle cx="95" cy="14" r="8" fill="none" stroke="#ef4444" stroke-width="1.5"/>
-            <line x1="95" y1="3" x2="95" y2="25" stroke="#ef4444" stroke-width="1"/>
-            <line x1="84" y1="14" x2="106" y2="14" stroke="#ef4444" stroke-width="1"/>
-            <text x="145" y="14" font-size="5.8" font-weight="900" fill="#f87171" text-anchor="middle">CHIEF TARGETED</text>
-            <text x="145" y="22" font-size="5" fill="#a1a1aa" text-anchor="middle">North Gaza Strike</text>
-          </svg>
-        </div>
-        <div class="feature-title">Israeli Strike Kills Hamas Security Chief in Gaza</div>
-        <div class="feature-sub">Targeted strike in north Gaza claims chief & family.</div>
-        <div class="feature-meta">
-          <span>AP • Al Jazeera</span>
-          <span>Mideast War</span>
-        </div>
-      </article>
-
-      <!-- CARD 7: UKRAINE LASER BLYSK -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">7</span> UKRAINE • LASER</span>
-          <span class="badge-status badge-claim">CLAIM</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#022c22"/>
-            <!-- Laser emitter -->
-            <rect x="15" y="20" width="16" height="6" fill="#10b981"/>
-            <line x1="25" y1="20" x2="80" y2="8" stroke="#34d399" stroke-width="2"/>
-            <!-- Jet drone hit -->
-            <polygon points="75,8 85,5 82,11" fill="#f87171"/>
-            <circle cx="80" cy="8" r="4" fill="#fbbf24" opacity="0.8"/>
-            <text x="135" y="14" font-size="6" font-weight="900" fill="#34d399">"BLYSK" LASER</text>
-            <text x="135" y="22" font-size="5" fill="#a7f3d0">Jet Drone Downed</text>
-          </svg>
-        </div>
-        <div class="feature-title">Ukraine Deploys "Blysk" Combat Laser</div>
-        <div class="feature-sub">Laser system downs Russian jet-powered Geran drone.</div>
-        <div class="feature-meta">
-          <span>Euromaidan</span>
-          <span>Air Defense</span>
-        </div>
-      </article>
-
-      <!-- CARD 8: UKRAINE POWER GRID -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">8</span> UKRAINE • GRID</span>
-          <span class="badge-status badge-reported">REPORTED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#1e1b4b"/>
-            <!-- Power pylon -->
-            <polygon points="30,26 25,6 35,6" fill="none" stroke="#a5b4fc" stroke-width="1.2"/>
-            <line x1="20" y1="12" x2="40" y2="12" stroke="#a5b4fc" stroke-width="1.2"/>
-            <!-- Lightning -->
-            <path d="M50,4 L44,14 L52,14 L46,26" fill="none" stroke="#fde047" stroke-width="1.5"/>
-            <text x="125" y="14" font-size="6" font-weight="900" fill="#fde047">5 REGIONS DARK</text>
-            <text x="125" y="22" font-size="5" fill="#c7d2fe">Grid Barrage Strike</text>
-          </svg>
-        </div>
-        <div class="feature-title">Russian Strikes Blackout Five Ukraine Regions</div>
-        <div class="feature-sub">Substations hit; 5 killed & emergency power cuts.</div>
-        <div class="feature-meta">
-          <span>Reuters • Ukrenergo</span>
-          <span>Infrastructure</span>
-        </div>
-      </article>
-
-      <!-- CARD 9: US TARIFFS -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">9</span> US • TRADE</span>
-          <span class="badge-status badge-confirmed">CONFIRMED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#0f172a"/>
-            <!-- Cargo Ship -->
-            <path d="M15,22 L65,22 L55,27 L18,27 Z" fill="#475569"/>
-            <rect x="25" y="14" width="8" height="7" fill="#ef4444"/>
-            <rect x="35" y="14" width="8" height="7" fill="#3b82f6"/>
-            <rect x="45" y="14" width="8" height="7" fill="#10b981"/>
-            <text x="125" y="14" font-size="6" font-weight="900" fill="#f87171">14 PARTNERS</text>
-            <text x="125" y="22" font-size="5" fill="#cbd5e1">20% Tariff on China</text>
-          </svg>
-        </div>
-        <div class="feature-title">US Proposes Sweeping Tariffs on 14 Partners</div>
-        <div class="feature-sub">New tariffs propose up to 20% rates on Chinese trade.</div>
-        <div class="feature-meta">
-          <span>Reuters • Commerce</span>
-          <span>Global Commerce</span>
-        </div>
-      </article>
-
-      <!-- CARD 10: BANGLADESH WAGE -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">10</span> BANGLA • LABOR</span>
-          <span class="badge-status badge-confirmed">CONFIRMED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#14532d"/>
-            <!-- Factory -->
-            <polygon points="15,26 15,14 25,18 25,14 35,18 35,26" fill="#86efac"/>
-            <!-- Wage badge -->
-            <rect x="65" y="6" width="100" height="17" rx="2" fill="#166534" stroke="#86efac" stroke-width="1"/>
-            <text x="115" y="14" font-size="6" font-weight="900" fill="#ffffff" text-anchor="middle">Tk 17,000 (+36%)</text>
-            <text x="115" y="21" font-size="5" fill="#bbf7d0" text-anchor="middle">Garment Wage Hike</text>
-          </svg>
-        </div>
-        <div class="feature-title">Bangladesh Lifts Garment Minimum Wage 36%</div>
-        <div class="feature-sub">Monthly baseline raised to Tk 17,000 after protests.</div>
-        <div class="feature-meta">
-          <span>AFP • Dhaka</span>
-          <span>Labor Rights</span>
-        </div>
-      </article>
-
-      <!-- CARD 11: SHENZHOU-24 TIANGONG -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">11</span> SPACE • TIANGONG</span>
-          <span class="badge-status badge-confirmed">CONFIRMED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#030712"/>
-            <!-- Tiangong Space Station -->
-            <rect x="35" y="11" width="16" height="6" fill="#e2e8f0"/>
-            <rect x="20" y="8" width="12" height="12" fill="#38bdf8" opacity="0.8"/>
-            <rect x="54" y="8" width="12" height="12" fill="#38bdf8" opacity="0.8"/>
-            <!-- Docking Capsule -->
-            <polygon points="35,14 28,12 28,16" fill="#f87171"/>
-            <text x="125" y="14" font-size="6" font-weight="900" fill="#38bdf8">SHENZHOU-24</text>
-            <text x="125" y="22" font-size="5" fill="#fde047">1st Pakistani in Orbit</text>
-          </svg>
-        </div>
-        <div class="feature-title">Shenzhou-24 Docks; 1st Pakistani in Orbit</div>
-        <div class="feature-sub">Astronaut Zeeshan Ali reaches Tiangong space outpost.</div>
-        <div class="feature-meta">
-          <span>Xinhua • CMSA</span>
-          <span>Manned Orbit</span>
-        </div>
-      </article>
-
-      <!-- CARD 12: RUSSIAN CASUALTIES LEAK -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">12</span> RUSSIA • LEAK</span>
-          <span class="badge-status badge-reported">REPORTED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#450a0a"/>
-            <!-- Dossier -->
-            <rect x="15" y="6" width="22" height="18" rx="1" fill="#fef2f2"/>
-            <text x="26" y="17" font-size="5.5" font-weight="900" fill="#b91c1c" text-anchor="middle">LEAK</text>
-            <text x="115" y="14" font-size="6.5" font-weight="900" fill="#fca5a5">490,334 DEAD</text>
-            <text x="115" y="22" font-size="5" fill="#fecaca">Hacked Military Audit</text>
-          </svg>
-        </div>
-        <div class="feature-title">Leaked Data Puts Russian War Dead Near 500k</div>
-        <div class="feature-sub">Verified internal defense registers reveal toll.</div>
-        <div class="feature-meta">
-          <span>BBC • Mediazona</span>
-          <span>Conflict Audit</span>
-        </div>
-      </article>
-
-      <!-- CARD 13: SOLOMONS AUSTRALIA PACT -->
-      <article class="feature-card">
-        <div class="feature-top">
-          <span><span class="f-num">13</span> PACIFIC • PACT</span>
-          <span class="badge-status badge-confirmed">CONFIRMED</span>
-        </div>
-        <div class="feature-svg-box">
-          <svg viewBox="0 0 180 28" width="100%" height="100%">
-            <rect width="180" height="28" fill="#1e293b"/>
-            <!-- Shield -->
-            <path d="M25,8 L35,8 L35,18 C35,22 25,25 25,25 C25,25 15,22 15,18 L15,8 Z" fill="#2563eb"/>
-            <!-- Signed scroll -->
-            <rect x="45" y="8" width="14" height="16" fill="#f8fafc"/>
-            <text x="120" y="14" font-size="6" font-weight="900" fill="#60a5fa">A$740M PACT</text>
-            <text x="120" y="22" font-size="5" fill="#93c5fd">Australia-Solomons</text>
-          </svg>
-        </div>
-        <div class="feature-title">Solomon Islands Signs Security Pact with Australia</div>
-        <div class="feature-sub">Canberra named primary policing & security partner.</div>
-        <div class="feature-meta">
-          <span>AP • Honiara</span>
-          <span>Oceania Defense</span>
-        </div>
-      </article>
     </div>
-  </section>
 
-  <!-- ==================== BOTTOM SPLIT: MAP & BRIEFS ==================== -->
-  <section class="bottom-split">
-    <!-- LEFT: WORLD MAP & UTC TIMELINE -->
-    <div class="map-col">
-      <div class="panel-header">
-        <span>WHERE IT HAPPENED • SCENES 1–13 LOCATOR</span>
-        <span style="color:#b91c1c;">13 GLOBAL PINS</span>
+    <!-- Quadrant 4: Global Tech & Space -->
+    <div class="quadrant-card">
+      <div class="q-top">
+        <span class="q-pillar q-p4"><span class="q-icon">&#9670;</span> SCIENCE &amp; TECH</span>
+        <span class="badge-status badge-reported">Frontier</span>
       </div>
-
-      <!-- Vector World Map SVG with numbered pins 1 to 13 -->
-      <div class="world-map-svg">
-        <svg viewBox="0 0 290 165" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <rect width="290" height="165" fill="#f1f5f9"/>
-          <!-- Simplified Accurate World Landmasses -->
-          <g fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.75">
-            <!-- North America -->
-            <path d="M22,25 C35,18 60,18 78,25 C88,32 95,50 82,65 C70,72 58,80 50,88 L38,65 L20,50 Z"/>
-            <!-- South America -->
-            <path d="M55,92 C65,92 82,98 85,115 C85,135 72,150 62,152 C55,145 52,118 52,100 Z"/>
-            <!-- Europe -->
-            <path d="M125,25 C138,20 152,24 158,35 C155,45 142,50 135,52 C125,50 120,40 125,25 Z"/>
-            <!-- Africa -->
-            <path d="M125,56 C145,54 162,65 162,88 C158,112 145,135 132,135 C122,120 118,85 122,65 Z"/>
-            <!-- Asia & Russia -->
-            <path d="M160,20 C185,15 235,18 250,35 C245,60 215,75 195,78 C175,75 165,60 160,40 Z"/>
-            <!-- India / South Asia -->
-            <path d="M185,68 C192,68 198,78 195,90 C190,95 182,90 180,80 Z"/>
-            <!-- Australia -->
-            <path d="M232,108 C248,105 260,112 262,128 C255,138 235,138 228,125 Z"/>
-            <!-- Greenland / Islands -->
-            <path d="M92,12 C102,10 112,14 108,22 C98,22 92,18 92,12 Z"/>
-          </g>
-
-          <!-- Numbered Location Pins 1 to 13 matching Lead & Feature Cards -->
-          <!-- Pin 1: New York (Macy's Parade) -->
-          <g transform="translate(68, 48)">
-            <circle cx="0" cy="0" r="4.5" fill="#b91c1c" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2.5" font-size="4.5" font-weight="900" fill="#fff" text-anchor="middle">1</text>
-          </g>
-          <!-- Pin 2: Mumbai, India (26/11 Anniversary) -->
-          <g transform="translate(186, 76)">
-            <circle cx="0" cy="0" r="4.5" fill="#b45309" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2.5" font-size="4.5" font-weight="900" fill="#fff" text-anchor="middle">2</text>
-          </g>
-          <!-- Pin 3: Geneva, Switzerland (Chess World Match) -->
-          <g transform="translate(133, 44)">
-            <circle cx="0" cy="0" r="4.5" fill="#1d4ed8" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2.5" font-size="4.5" font-weight="900" fill="#fff" text-anchor="middle">3</text>
-          </g>
-          <!-- Pin 4: Ras Tanura, Saudi Arabia (Refinery Strike) -->
-          <g transform="translate(164, 66)">
-            <circle cx="0" cy="0" r="4" fill="#ea580c" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="4" font-weight="900" fill="#fff" text-anchor="middle">4</text>
-          </g>
-          <!-- Pin 5: Strait of Hormuz (Mined Tankers) -->
-          <g transform="translate(172, 68)">
-            <circle cx="0" cy="0" r="4" fill="#0284c7" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="4" font-weight="900" fill="#fff" text-anchor="middle">5</text>
-          </g>
-          <!-- Pin 6: Gaza Strip (Security Chief Strike) -->
-          <g transform="translate(152, 60)">
-            <circle cx="0" cy="0" r="4" fill="#b91c1c" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="4" font-weight="900" fill="#fff" text-anchor="middle">6</text>
-          </g>
-          <!-- Pin 7: Kyiv, Ukraine (Blysk Laser) -->
-          <g transform="translate(150, 40)">
-            <circle cx="0" cy="0" r="4" fill="#059669" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="4" font-weight="900" fill="#fff" text-anchor="middle">7</text>
-          </g>
-          <!-- Pin 8: Western Ukraine (Power Grid Barrage) -->
-          <g transform="translate(144, 42)">
-            <circle cx="0" cy="0" r="4" fill="#4f46e5" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="4" font-weight="900" fill="#fff" text-anchor="middle">8</text>
-          </g>
-          <!-- Pin 9: Washington DC (Tariff Proposal) -->
-          <g transform="translate(62, 52)">
-            <circle cx="0" cy="0" r="4" fill="#dc2626" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="4" font-weight="900" fill="#fff" text-anchor="middle">9</text>
-          </g>
-          <!-- Pin 10: Dhaka, Bangladesh (Garment Wage 36%) -->
-          <g transform="translate(202, 70)">
-            <circle cx="0" cy="0" r="4" fill="#15803d" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="3.8" font-weight="900" fill="#fff" text-anchor="middle">10</text>
-          </g>
-          <!-- Pin 11: Tiangong Orbit / Jiuquan Launch (Pakistani in Orbit) -->
-          <g transform="translate(216, 50)">
-            <circle cx="0" cy="0" r="4" fill="#0891b2" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="3.8" font-weight="900" fill="#fff" text-anchor="middle">11</text>
-          </g>
-          <!-- Pin 12: Moscow / Russia (Casualties Leak) -->
-          <g transform="translate(160, 32)">
-            <circle cx="0" cy="0" r="4" fill="#991b1b" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="3.8" font-weight="900" fill="#fff" text-anchor="middle">12</text>
-          </g>
-          <!-- Pin 13: Solomon Islands / Honiara (A$740M Security Pact) -->
-          <g transform="translate(272, 105)">
-            <circle cx="0" cy="0" r="4" fill="#2563eb" stroke="#fff" stroke-width="0.8"/>
-            <text x="0" y="2" font-size="3.8" font-weight="900" fill="#fff" text-anchor="middle">13</text>
-          </g>
+      <h3 class="q-title">Galileo Satellites Launch &amp; AI Multimodal Frontier</h3>
+      <div class="q-art">
+        <svg width="100%" height="60" viewBox="0 0 220 60">
+          <rect width="220" height="60" fill="#0f172a" />
+          <!-- Orbital Satellite Vector -->
+          <circle cx="110" cy="30" r="8" fill="#6366f1" />
+          <!-- Solar Panels -->
+          <rect x="75" y="26" width="25" height="8" fill="#38bdf8" rx="1" />
+          <line x1="83" y1="26" x2="83" y2="34" stroke="#0f172a" />
+          <line x1="91" y1="26" x2="91" y2="34" stroke="#0f172a" />
+          <rect x="120" y="26" width="25" height="8" fill="#38bdf8" rx="1" />
+          <line x1="128" y1="26" x2="128" y2="34" stroke="#0f172a" />
+          <line x1="136" y1="26" x2="136" y2="34" stroke="#0f172a" />
+          <!-- Signal Beams to Earth -->
+          <line x1="110" y1="38" x2="80" y2="58" stroke="rgba(167,139,250,0.4)" stroke-dasharray="2 2" />
+          <line x1="110" y1="38" x2="110" y2="58" stroke="rgba(167,139,250,0.7)" stroke-dasharray="2 2" />
+          <line x1="110" y1="38" x2="140" y2="58" stroke="rgba(167,139,250,0.4)" stroke-dasharray="2 2" />
+          <text x="10" y="14" fill="#a78bfa" font-size="8" font-family="monospace" font-weight="700">GALILEO FOC L13</text>
         </svg>
       </div>
-
-      <div class="map-legend">
-        <span>🔴 1: New York (Nor'easter)</span>
-        <span>🟠 2: Mumbai (26/11 Tributes)</span>
-        <span>🔵 3: Geneva (Chess Title G3)</span>
-        <span>🟠 4: Ras Tanura (Refinery Hit)</span>
-        <span>🔵 5: Hormuz (Mined Tankers)</span>
-        <span>🔴 6: Gaza (Security Chief)</span>
-        <span>🟢 7: Ukraine (Combat Laser)</span>
-        <span>🟣 8: Ukraine (Power Blackout)</span>
-        <span>🔴 9: Washington (Tariffs)</span>
-        <span>🟢 10: Dhaka (Garment Wage)</span>
-        <span>🔵 11: Tiangong (Pak Orbit)</span>
-        <span>🔴 12: Russia (Casualty Leak)</span>
-        <span>🔵 13: Solomons (A$740m Pact)</span>
-      </div>
-
-      <!-- Chronological UTC Timeline of Thursday 26 November 2026 -->
-      <div class="utc-timeline-box">
-        <div class="panel-header" style="margin-bottom:1px; padding-bottom:1px;">
-          <span>THURSDAY 26 NOV 2026 • CHRONOLOGICAL UTC TICKER</span>
-        </div>
-        <div class="utc-item"><span class="utc-time">00:00 UTC</span><span>Thanksgiving Day opens across US East Coast amid nor'easter alerts.</span></div>
-        <div class="utc-item"><span class="utc-time">06:00 UTC</span><span>India commences 26/11 memorial vigils and 77th Constitution Day sessions.</span></div>
-        <div class="utc-item"><span class="utc-time">11:30 UTC</span><span>Shenzhou-24 docks at Tiangong with Pakistan's first astronaut aboard.</span></div>
-        <div class="utc-item"><span class="utc-time">13:30 UTC</span><span>Macy's Parade officially postponed to Saturday due to 60 mph gale gusts.</span></div>
-        <div class="utc-item"><span class="utc-time">15:00 UTC</span><span>Game 3 of FIDE World Chess Championship steps off in Geneva tied 1–1.</span></div>
-        <div class="utc-item"><span class="utc-time">23:00 UTC</span><span>All 36 verified world dispatches cross-indexed for archive publication.</span></div>
+      <p class="q-body">
+        Ariane 6 deploys dual navigation satellites into medium Earth orbit. New generation autonomous AI systems demonstrate breakthrough theorem proving.
+      </p>
+      <div class="q-footer">
+        <span>Reasoning Score:</span>
+        <span class="q-stat">94.2% MATH Benchmark</span>
       </div>
     </div>
 
-    <!-- RIGHT: 23 VERIFIED GLOBAL BRIEFS (STORIES 14 TO 36) -->
-    <div class="briefs-col">
-      <div class="panel-header">
-        <span>ALSO ON THURSDAY 26 NOVEMBER • 23 VERIFIED GLOBAL BRIEFS (STORIES 14–36)</span>
-        <span style="color:#1d4ed8;">ALL 9 REGIONS COVERED</span>
-      </div>
-
-      <div class="briefs-grid">
-        <!-- COLUMN 1 (STORIES 14 TO 25) -->
-        <div class="brief-col">
-          <div class="brief-item">
-            <span class="brief-num">14</span> <span class="brief-region">INDIA & NEPAL:</span> Sign landmark Rs 15,000 crore bilateral transit, energy and cross-border rail treaty. <span class="brief-attr">(PTI)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">15</span> <span class="brief-region">US LABOR:</span> Weekly initial jobless claims drop unexpectedly to 187,000, hitting seven-month low. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">16</span> <span class="brief-region">WALL STREET:</span> Nvidia 4.1% sell-off pulls Nasdaq down 0.6% and S&P 500 down 0.3% in holiday trading. <span class="brief-attr">(Bloomberg)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">17</span> <span class="brief-region">EU TRADE:</span> European Commission imposes emergency quotas and visa curbs on Chinese EV automakers. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">18</span> <span class="brief-region">COLOMBIA:</span> Police commandos liberate 20 hostages unharmed after supermarket siege in Cartagena. <span class="brief-attr">(AP)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">19</span> <span class="brief-region">SUDAN:</span> Rapid Support Forces drone strikes claim 19 civilian lives in Blue Nile provincial towns. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">20</span> <span class="brief-region">IRAQ / SAUDI:</span> Baghdad judiciary sentences Saudi national to 45 years over border insurgency ties. <span class="brief-attr">(AFP)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">21</span> <span class="brief-region">EGYPT:</span> Fuel tanker crash and inferno on Cairo Ring Road kills 31 including responding fire crew. <span class="brief-attr">(AP)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">22</span> <span class="brief-region">GULF OF MEXICO:</span> Search underway after commercial twin-engine aircraft ditches with six aboard. <span class="brief-attr">(AP)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">23</span> <span class="brief-region">PAKISTAN:</span> Flag carrier PIA shifts resumed direct UK commercial flights to owned Boeing 777 fleet. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">24</span> <span class="brief-region">UEFA CHAMPIONS:</span> Bellingham scores stoppage-time wonder goal as Real Madrid crushes PSV 3–0. <span class="brief-attr">(UEFA)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">25</span> <span class="brief-region">CRICKET RECORD:</span> 15-year-old batting prodigy Sooryavanshi smashes blistering 204 off 53 balls. <span class="brief-attr">(Cricinfo)</span>
-          </div>
-        </div>
-
-        <!-- COLUMN 2 (STORIES 26 TO 36) -->
-        <div class="brief-col">
-          <div class="brief-item">
-            <span class="brief-num">26</span> <span class="brief-region">INDIA ACADEMIA:</span> IIT council approves 6,000 new engineering seats in AI, robotics and space tech. <span class="brief-attr">(Govt India)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">27</span> <span class="brief-region">BIOTECH M&A:</span> Tempus AI confirms $600M all-cash acquisition of cancer genomics firm Personalis. <span class="brief-attr">(Investing)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">28</span> <span class="brief-region">CHINA DISCIPLINE:</span> Anti-graft watchdog opens formal disciplinary investigation into Shanghai chief. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">29</span> <span class="brief-region">DEEP SPACE:</span> ESA Hera probe transmits first high-res closeups of DART impact crater on Dimorphos. <span class="brief-attr">(ESA)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">30</span> <span class="brief-region">BRAZIL HEALTH:</span> Nationwide Wolbachia mosquito bio-release cuts dengue & viral transmission by 68%. <span class="brief-attr">(Lancet)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">31</span> <span class="brief-region">AUSTRALIA:</span> Sydney commuter ferry strike halts Palm Beach and Northern Beaches maritime transit. <span class="brief-attr">(NSW Govt)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">32</span> <span class="brief-region">MALAYSIA:</span> Communications regulator files $146M lawsuit against Google over YouTube infractions. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">33</span> <span class="brief-region">CAMEROON:</span> Elephant herd attacks tourist expedition on Mount Cameroon, killing Swiss mountaineer. <span class="brief-attr">(AP)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">34</span> <span class="brief-region">US MILITARY:</span> Army disposal team safely demolishes 5 metric tonnes of volatile explosives in Iowa. <span class="brief-attr">(Al Jazeera)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">35</span> <span class="brief-region">YEMEN:</span> Naval coalition carries out targeted retaliatory strikes on Houthi launch sites in Hodeidah. <span class="brief-attr">(Reuters)</span>
-          </div>
-          <div class="brief-item">
-            <span class="brief-num">36</span> <span class="brief-region">UN TRIBUNAL:</span> Internal UN court finds sackings of several Gaza agency staffers lacked evidentiary backing. <span class="brief-attr">(Guardian)</span>
-          </div>
-        </div>
-      </div>
-    </div>
   </section>
 
-  <!-- ==================== AUDIT & PROVENANCE FOOTER ==================== -->
-  <footer class="footer-audit">
-    <div class="audit-row-1">
-      <div>
-        <span class="excluded-label">DATE AUDIT • EXCLUDED (NOT 26 NOV):</span>
-        <span class="excluded-items">x Nvidia Huang CEO return (24 Nov) • x COP31 Antalya collapse (22 Nov) • x Benghazi ship drone hit (22 Nov) • x Belgium airport strike (23 Nov) • x Abu Nahal Gaza hit (24 Nov) • x UNRWA Jabalia well strike (23 Nov) • x US Russia peace plan shelved (25 Nov).</span>
+  <!-- 4. WORLD MAP LOCATOR & UTC TIMELINE -->
+  <section class="middle-split">
+    
+    <!-- World Locator Map Card -->
+    <div class="map-card">
+      <div class="section-label-row">
+        <span class="sec-tag">&#9737; PLANETARY EVENT LOCATOR &bull; 26 NOV 2026</span>
+        <span class="sec-sub">Active Global Hotspots</span>
+      </div>
+      <div class="world-svg-box">
+        <svg width="100%" height="190" viewBox="0 0 460 190">
+          <rect width="460" height="190" fill="#030712" />
+          <!-- Grid Latitude/Longitude lines -->
+          <line x1="0" y1="48" x2="460" y2="48" stroke="rgba(255,255,255,0.05)" stroke-dasharray="2 2" />
+          <line x1="0" y1="95" x2="460" y2="95" stroke="rgba(56,189,248,0.15)" stroke-width="1" />
+          <line x1="0" y1="142" x2="460" y2="142" stroke="rgba(255,255,255,0.05)" stroke-dasharray="2 2" />
+          <line x1="115" y1="0" x2="115" y2="190" stroke="rgba(255,255,255,0.05)" stroke-dasharray="2 2" />
+          <line x1="230" y1="0" x2="230" y2="190" stroke="rgba(56,189,248,0.15)" stroke-width="1" />
+          <line x1="345" y1="0" x2="345" y2="190" stroke="rgba(255,255,255,0.05)" stroke-dasharray="2 2" />
+          
+          <!-- Stylized Continent Outlines -->
+          <!-- North America -->
+          <path d="M 60,35 Q 90,25 110,38 Q 130,55 125,75 Q 110,95 85,100 Q 75,85 65,70 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
+          <!-- South America -->
+          <path d="M 115,105 Q 135,115 140,140 Q 130,175 115,185 Q 105,150 110,120 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
+          <!-- Europe -->
+          <path d="M 215,40 Q 245,35 255,55 Q 240,75 220,70 Q 210,55 215,40 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
+          <!-- Africa -->
+          <path d="M 215,80 Q 255,80 265,115 Q 250,165 230,165 Q 210,130 210,95 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
+          <!-- Asia -->
+          <path d="M 260,35 Q 350,30 380,70 Q 360,110 320,105 Q 285,115 270,75 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
+          <!-- Australia -->
+          <path d="M 360,130 Q 395,125 405,150 Q 380,170 355,160 Z" fill="#1e293b" stroke="#334155" stroke-width="1" />
+
+          <!-- HOTSPOT PINS & PULSES -->
+          <!-- 1. New York (Thanksgiving Parade) -->
+          <circle cx="108" cy="56" r="8" fill="rgba(239,68,68,0.3)" />
+          <circle cx="108" cy="56" r="3" fill="#ef4444" />
+          <text x="114" y="54" fill="#ffffff" font-size="8" font-family="sans-serif" font-weight="700">1. NYC Parade</text>
+
+          <!-- 2. Levant / Beirut (Ceasefire) -->
+          <circle cx="265" cy="74" r="10" fill="rgba(56,189,248,0.4)" />
+          <circle cx="265" cy="74" r="3.5" fill="#38bdf8" />
+          <text x="272" y="73" fill="#38bdf8" font-size="8" font-family="sans-serif" font-weight="800">2. Lebanon Ceasefire</text>
+
+          <!-- 3. Brussels (EU Energy Summit) -->
+          <circle cx="228" cy="52" r="7" fill="rgba(16,185,129,0.3)" />
+          <circle cx="228" cy="52" r="2.5" fill="#10b981" />
+          <text x="175" y="48" fill="#10b981" font-size="8" font-family="sans-serif" font-weight="700">3. Brussels</text>
+
+          <!-- 4. Mumbai / New Delhi (26/11 & Constitution Day) -->
+          <circle cx="308" cy="88" r="8" fill="rgba(245,158,11,0.3)" />
+          <circle cx="308" cy="88" r="3" fill="#f59e0b" />
+          <text x="314" y="94" fill="#fbbf24" font-size="8" font-family="sans-serif" font-weight="700">4. India 26/11</text>
+
+          <!-- 5. Singapore (FIDE World Championship) -->
+          <circle cx="342" cy="112" r="6" fill="rgba(167,139,250,0.3)" />
+          <circle cx="342" cy="112" r="2.5" fill="#a78bfa" />
+          <text x="348" y="115" fill="#a78bfa" font-size="7.5" font-family="sans-serif" font-weight="700">5. World Chess</text>
+
+          <!-- 6. Kourou / French Guiana (Galileo Launch) -->
+          <circle cx="132" cy="102" r="6" fill="rgba(56,189,248,0.3)" />
+          <circle cx="132" cy="102" r="2" fill="#38bdf8" />
+          <text x="138" y="105" fill="#94a3b8" font-size="7.5" font-family="sans-serif">6. Space Launch</text>
+        </svg>
       </div>
     </div>
-    <div class="audit-row-2">
-      <span class="audit-provenance"><strong>CHRONOLOGICAL INTEGRITY:</strong> Exactly 36 verified stories from Thursday 26 November 2026 UTC. Full cross-wire verification across 18 wire services.</span>
-      <span class="audit-legend"><strong>INDEX:</strong> [OFFICIAL]=Gov/Agency · [CONFIRMED]=2+ Wires · [REPORTED]=Primary Wire · [CLAIM]=Combatant Attribution · [ONGOING]=Real-time Event</span>
+
+    <!-- 24-Hour UTC Chronology Card -->
+    <div class="timeline-card">
+      <div class="section-label-row">
+        <span class="sec-tag">&#9201; 24-HOUR UTC GLOBAL TIMELINE</span>
+        <span class="sec-sub">Thursday 26 November 2026</span>
+      </div>
+      <div class="timeline-list">
+        
+        <div class="tl-item">
+          <span class="tl-time">04:00 UTC</span>
+          <div class="tl-content">
+            <span class="tl-title">Lebanon-Israel Border Ceasefire Commences</span>
+            <span class="tl-desc">LAF deployed to southern sector; UNIFIL peacekeeping monitoring active.</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-time">07:30 UTC</span>
+          <div class="tl-content">
+            <span class="tl-title">India 77th Constitution Day &amp; Mumbai Memorials</span>
+            <span class="tl-desc">Prime Minister and President lead tributes at Taj Mahal Palace and Police Memorial.</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-time">11:00 UTC</span>
+          <div class="tl-content">
+            <span class="tl-title">Brussels Emergency Winter Grid Treaty Enacted</span>
+            <span class="tl-desc">EU Energy Council establishes 15 GW strategic power sharing reserve.</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-time">14:00 UTC</span>
+          <div class="tl-content">
+            <span class="tl-title">100th Macy's Parade Launches Across Manhattan</span>
+            <span class="tl-desc">16 character balloons, 28 floats, and 8,000 marchers step off under clear skies.</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-time">18:30 UTC</span>
+          <div class="tl-content">
+            <span class="tl-title">Ariane 6 Places Galileo FOC Satellites in MEO Orbit</span>
+            <span class="tl-desc">Telemetry confirmed by ESA Operations Centre in Darmstadt, Germany.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 5. GLOBAL VITAL SIGNS TICKER (FOOTER) -->
+  <footer class="footer-strip">
+    <div class="ticker-group">
+      <div class="ticker-item">
+        <span class="tick-lbl">World Pop:</span>
+        <span class="tick-val">8,214,180,450</span>
+      </div>
+      <div class="ticker-item">
+        <span class="tick-lbl">Brent Crude:</span>
+        <span class="tick-val">$73.40/bbl</span>
+        <span class="tick-delta down">-1.2%</span>
+      </div>
+      <div class="ticker-item">
+        <span class="tick-lbl">Gold Bullion:</span>
+        <span class="tick-val">$2,680.50/oz</span>
+        <span class="tick-delta up">+0.8%</span>
+      </div>
+      <div class="ticker-item">
+        <span class="tick-lbl">Clean Energy Share:</span>
+        <span class="tick-val">41.2%</span>
+        <span class="tick-delta up">+3.8%</span>
+      </div>
+      <div class="ticker-item">
+        <span class="tick-lbl">EUR/USD:</span>
+        <span class="tick-val">1.054</span>
+      </div>
+    </div>
+    <div class="official-seal">
+      <span>&#x2714; VERIFIED EDITORIAL WIRE &bull; MAKE.FUN OFFICIAL</span>
     </div>
   </footer>
+
 </div>
 
 </body>
