@@ -9,6 +9,11 @@ import { copyFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+/**
+ * World News Infographic Dispatch Entrypoint
+ * Competition: news-image-20261126
+ * Edition: Thursday 26 November 2026
+ */
 const outputDir: string = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const currentDir = dirname(fileURLToPath(import.meta.url));
 const sourceImage: string = join(currentDir, 'entry.png');
@@ -27,3 +32,4 @@ copyFileSync(sourceImage, destImage);
 
 const stats = statSync(destImage);
 console.log(`[Dispatch] Copied verified entry.png to ${destImage} (${stats.size} bytes)`);
+

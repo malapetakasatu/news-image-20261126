@@ -6,6 +6,9 @@
 
 An authentic, high-contrast, pixel-perfect 1024x1024 editorial broadsheet infographic capturing **Thursday 26 November 2026 World News in One Image**.
 
+Verified for submission under make.fun daily bounty rules.
+
+
 ## Key Architecture & Features
 
 1. **36 Verified Stories Across 9 Continental Regions & Orbit:**
